@@ -1,8 +1,8 @@
 import { definePlugin } from 'sanity'
-import { DocumentActionDuplicate } from './DocumentActionDuplicate'
+import { DocumentActionDuplicate } from './DocumentActionDuplicate.js'
 
 /** @typedef {{ reportError(e: Error): void }} Options */
-export { clear } from './clear'
+export { clear } from './clear.js'
 
 export const sanityPluginDuplicate = definePlugin(
   /** @type {import('sanity').PluginFactory<Options>} */

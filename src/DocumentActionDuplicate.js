@@ -1,7 +1,7 @@
 import { CopyIcon } from '@sanity/icons/Copy'
 import { useRouter } from 'sanity/router'
 
-import { clear } from './clear'
+import { clear } from './clear.js'
 
 export function DocumentActionDuplicate({ document, schema, schemaType, getClient, reportError, onComplete }) {
   const router = useRouter()
